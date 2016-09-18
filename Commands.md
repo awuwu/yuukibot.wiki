@@ -1,0 +1,19 @@
+Commands
+---
+
+Command | Description |
+--- | :---
+`/awuwu`   | Makes YuukiBot Awuwu. Random Number of 'wu's are appended to the end.
+`/uwah`    | Makes YuukiBot Embarassed.
+`/win`     | Displays a GIF from the win/ directory.
+`/points`  | Displays a GIF from the points/ directory.
+`/quote`   | Picks a random quote from the quote.txt file.
+`/fortune` | Takes input and processes mystical, mythical RNG to return a vaugely in-character answer somehow.
+`/spiral`  | Displays a GIF from the spiral/ directory.
+`/moo`     | Makes YuukiBot Moo.
+`/bray`    | Makes YuukiBot Bray.
+`/me`      | Returns input after /me in bold, similar to how /me worked in IRC.
+`/tweet`   | Sends a Tweet to the userpage which is defined in the twitter section of the config file. For more on Twitter API, visit http://api.twitter.com/ for details. Can only be run by the us$
+`/about`   | Returns an about message on YuukiBot |
+
+Note: commands will work even in a chatroom with multiple bots.
