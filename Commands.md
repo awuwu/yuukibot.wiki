@@ -5,8 +5,8 @@ Command | Description |
 --- | :---
 `/awuwu`   | Makes YuukiBot Awuwu. Random Number of 'wu's are appended to the end.
 `/uwah`    | Makes YuukiBot Embarassed.
-`/win`     | Displays a GIF from the win/ directory.
-`/points`  | Displays a GIF from the points/ directory.
+`/win`     | Displays a GIF from the win/ directory. v1.2.1 -- If done by the telegram user set in config, assigns a point value of 500.
+`/points`  | Displays a GIF from the points/ directory. v1.2.0 -- If done by the telegram user set in config, assigns a random point value between 150 and 500.
 `/quote`   | Picks a random quote from the quote.txt file.
 `/fortune` | Takes input and processes mystical, mythical RNG to return a vaugely in-character answer somehow.
 `/spiral`  | Displays a GIF from the spiral/ directory.
