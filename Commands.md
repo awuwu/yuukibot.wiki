@@ -1,3 +1,7 @@
+Whats New
+---
+Check out the [README](https://github.com/awuwu/yuukibot/blob/master/README.md) for whats new program wise.
+
 Commands
 ---
 
