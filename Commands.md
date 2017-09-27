@@ -19,7 +19,7 @@ Command | Description |
 `/moo`     | Makes YuukiBot Moo.
 `/bray`    | Makes YuukiBot Bray.
 `/me`      | Returns input after /me in bold, similar to how /me worked in IRC.
-`/tweet`   | Sends a Tweet to the userpage which is defined in the twitter section of the config file. For more on Twitter API, visit http://api.twitter.com/ for details. Can only be run by the user identified in `telegram_handle` in the config.
+`/tweet`   | Sends a Tweet to the userpage which is defined in the twitter section of the config file. For more on Twitter API, visit http://api.twitter.com/ for details. Can only be run by the user identified in v1.4.1 -- `telegram_id` in the config.
 `/about`   | Returns an about message on YuukiBot |
 `/top`     | Displays Top 5 in Point Counts v1.4.0 -- Now only shows users whom have gotten points in the upgraded system |
 
