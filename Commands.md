@@ -15,6 +15,7 @@ Command | Description |
 `/quote`   | Picks a random quote from the quote.txt file.
 `/fortune` | Takes input and processes mystical, mythical RNG to return a vaugely in-character answer somehow.
 `/shrug`   | Shrug~
+`/riot`    | v1.6.0 -- Yuukibot raises their dongers (Available in Inline starting v1.6.1)
 `/spiral`  | Displays a GIF from the spiral/ directory.
 `/moo`     | Makes YuukiBot Moo.
 `/bray`    | Makes YuukiBot Bray.
